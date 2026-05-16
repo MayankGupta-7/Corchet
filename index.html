@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rainbow Corchet | Hand-hooked with Love</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#efeee3",
+                    "primary": "#8a4b2b",
+                    "on-surface-variant": "#53433d",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#703718",
+                    "inverse-surface": "#303129",
+                    "tertiary-container": "#777568",
+                    "surface": "#fbfaee",
+                    "surface-dim": "#dbdbcf",
+                    "secondary-fixed-dim": "#bbccab",
+                    "on-secondary-fixed": "#121f0a",
+                    "tertiary": "#5e5c51",
+                    "primary-fixed-dim": "#ffb693",
+                    "surface-tint": "#8d4e2d",
+                    "secondary": "#536348",
+                    "on-tertiary-fixed-variant": "#49473c",
+                    "secondary-container": "#d6e8c6",
+                    "on-primary-fixed": "#351000",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#e7e2d4",
+                    "primary-fixed": "#ffdbcc",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#59694e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e9e9dd",
+                    "on-tertiary-fixed": "#1d1c13",
+                    "background": "#fbfaee",
+                    "on-surface": "#1b1c15",
+                    "inverse-primary": "#ffb693",
+                    "on-background": "#1b1c15",
+                    "surface-container-low": "#f5f4e8",
+                    "secondary-fixed": "#d6e8c6",
+                    "outline-variant": "#d8c2b9",
+                    "surface-container-highest": "#e4e3d7",
+                    "on-primary-container": "#fffbff",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e4e3d7",
+                    "primary-container": "#a86341",
+                    "outline": "#86736b",
+                    "surface-bright": "#fbfaee",
+                    "tertiary-fixed-dim": "#cbc6b8",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f2f1e5",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#fffbff",
+                    "on-secondary-fixed-variant": "#3c4b32"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "lg": "48px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    display: inline-block;
+    line-height: 1
+    }
+.stitched-line {
+    background-image: linear-gradient(to right, #536348 50%, transparent 50%);
+    background-size: 12px 2px;
+    background-repeat: repeat-x
+    }
+.grain-overlay {
+    position: relative
+    }
+.grain-overlay::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBOYuRc5pYp5nhIP-BS83Lmjq4lKSUDyvagjHRr9IcTeFwNYovoW9gMdV6rcmAwqxXjxZAs5GoATYkrOKPAQmitSSoBfeBLUJErZyw_7yJgFZXxJMK7l-6jLOuRyNQuI_zWd1krNCtgRJKmpfEe1K7lf9MCyQESz8ZbVPS34sIzUdA0EklBuErXkR7C2Kjn2VtWCV-5xEvQPhplvRMOmHjE49FWPjm58X4YJ5-NukRmVxgR_2QEuPB0xrpMvm8Xr-FpM_46pn-olAC9);
+    opacity: 0.05;
+    pointer-events: none
+    }
+.warm-depth {
+    box-shadow: 0 4px 20px -4px rgba(197, 123, 87, 0.1)
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20 bg-surface dark:bg-surface-dim bg-surface-container-low dark:bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-md">
+<span class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed-dim">Rainbow Corchet</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-md text-label-md hover:text-primary-container dark:hover:text-primary-fixed hover:scale-105 transition-all duration-300 active:scale-95" href="#">Shop</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-md text-label-md hover:text-primary-container dark:hover:text-primary-fixed hover:scale-105 transition-all duration-300 active:scale-95" href="#">Gallery</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-md text-label-md hover:text-primary-container dark:hover:text-primary-fixed hover:scale-105 transition-all duration-300 active:scale-95" href="#">Our Story</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-md text-label-md hover:text-primary-container dark:hover:text-primary-fixed hover:scale-105 transition-all duration-300 active:scale-95" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-primary hover:scale-110 transition-transform p-xs" data-icon="search">search</button>
+<button class="material-symbols-outlined text-primary hover:scale-110 transition-transform p-xs" data-icon="shopping_cart">shopping_cart</button>
+<button class="material-symbols-outlined text-primary hover:scale-110 transition-transform p-xs" data-icon="favorite">favorite</button>
+<button class="material-symbols-outlined text-primary hover:scale-110 transition-transform p-xs" data-icon="person">person</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full max-w-container-max mx-auto px-gutter py-xl md:py-24 overflow-hidden">
+<div class="grid md:grid-cols-2 gap-xl items-center">
+<div class="z-10 order-2 md:order-1">
+<span class="inline-block px-md py-xs rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md mb-md">Artisan Crafted</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-md">Hand-hooked with Love</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-md">
+                        Discover a curated collection of handmade treasures, where every stitch tells a story of heritage, patience, and the warmth of a home studio.
+                    </p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-on-primary px-lg py-md rounded-lg font-label-md text-label-md warm-depth hover:translate-y-[-2px] active:scale-95 transition-all">Explore Collection</button>
+<button class="border-2 border-secondary text-secondary px-lg py-md rounded-lg font-label-md text-label-md hover:bg-secondary-container/20 transition-all">Our Process</button>
+</div>
+</div>
+<div class="relative order-1 md:order-2">
+<div class="grain-overlay rounded-2xl overflow-hidden aspect-[4/5] md:aspect-square warm-depth">
+<img class="w-full h-full object-cover" data-alt="A close-up high-resolution photograph of a hand-knitted textured blanket in a warm terracotta color resting on a cream-colored minimalist wooden chair. The lighting is soft and golden, evocative of a late afternoon in a cozy sunlit studio. The composition emphasizes the intricate loops and soft fibers of the yarn, aligning with a luxury slow-fashion aesthetic. The overall mood is peaceful and artisanal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwIL4c7sUeMxXga3HjuZyAlj6f7bITn3sq8xMD8X-LzjKEgKut8uvy0rbJBAHBYN2w91qMoWCmrTZ-UIp3NVfWlrELRCp1LY-xkSWRDy5asGXfT_GvMqYUIWr4tlUhlZLqieKRVMD8lBKZg6-iYiVk7zw6V1niaZFEZ5ko8A08SXHcBWnaBir1w-iiai8eTyEgb8UYPQCgJwqISEACZEGDHPyx29toIqTaIcxhW4rfaoJfHp6mMd50_oCvAM72Ciun840r0kVUDUYY"/>
+</div>
+<div class="absolute -bottom-base -left-base md:-left-lg bg-surface-container-high p-md rounded-xl warm-depth max-w-[180px] hidden sm:block">
+<p class="font-label-sm text-label-sm text-secondary italic">"The texture is incredible, you can really feel the care in every row."</p>
+</div>
+</div>
+</div>
+<!-- Decorative stitched line -->
+<div class="stitched-line h-[2px] w-full mt-xl opacity-20"></div>
+</section>
+<!-- Featured Products Bento -->
+<section class="w-full max-w-container-max mx-auto px-gutter py-xl">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">The Seasonal Edit</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Carefully crafted staples for a slower pace of life.</p>
+</div>
+<a class="font-label-md text-label-md text-primary flex items-center gap-xs hover:underline decoration-2 underline-offset-4" href="#">
+                    View all items <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md md:grid-rows-2 h-auto md:h-[800px]">
+<!-- Large Card: Blankets -->
+<div class="md:col-span-2 md:row-span-2 group cursor-pointer bg-surface-container-low rounded-xl overflow-hidden warm-depth transition-transform duration-500 hover:scale-[1.01] flex flex-col">
+<div class="relative flex-grow grain-overlay overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A large, cozy ivory-toned crochet blanket with deep textures and tassels, draped over a minimalist beige linen sofa in a bright, modern living room. The scene is illuminated by diffused daylight, highlighting the organic warmth and premium craftsmanship of the textile. The aesthetic is clean, sophisticated, and deeply rooted in the tactile minimalism design style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDgBirLzpxuTT4rbmkfHnXGTfmSn_RaCtbKIYJhdgrnb5fPkH_zDAiBaJ0A9Uy_nW_Ens-ZhDjozl1nbr0NtbC_22eDd3_0hSgRcG8NiFjbWm-2eqWEX_vjpiwq7Nw7UoOst6tqo4nDdif0W7wLO1Bd9iLROroYW_crtYeE4JAe8jhEU5IaoWTgqMIhPMZxLlAqDieOz4qozkUoE9UCBXKVp0SxNubrueowESdNi-69l74Dsqk5qpR1Q6bxt6b-VOstr2irwvhzpBT"/>
+<div class="absolute top-md left-md">
+<span class="bg-surface/90 backdrop-blur-md px-md py-xs rounded-full font-label-sm text-label-sm text-primary">Best Seller</span>
+</div>
+</div>
+<div class="p-lg bg-surface flex justify-between items-center">
+<div>
+<h3 class="font-headline-sm text-headline-sm">Textured Blankets</h3>
+<p class="text-on-surface-variant font-label-md">Available in 6 Earth Tones</p>
+</div>
+<span class="text-primary font-headline-sm">$180.00</span>
+</div>
+</div>
+<!-- Amigurumi Card -->
+<div class="md:col-span-2 group cursor-pointer bg-surface-container-low rounded-xl overflow-hidden warm-depth transition-transform duration-500 hover:scale-[1.01] flex flex-col">
+<div class="relative flex-grow grain-overlay overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A collection of adorable, hand-crocheted amigurumi toys including a small brown bear and a cream rabbit, arranged on a light wood surface. The setting is a soft-focus nursery with warm, ambient lighting that accentuates the squishy, huggable nature of the toys. The color palette consists of soft beiges and sage greens, maintaining a professional yet comforting artisanal look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr5nNSTqyTaVmvHY3QRLxu1Lxcnh1Hb3n_QNaVo_MQC0CZxerfnSWp_RbdLOp1nCq7hnhPJCA0Llh2pqRT6sY2bROpEPL7CWnQSzFWjEJax9R0lN6EngWE-TJZPUuAhqHLCrYyyDFgmYmpXt3Mh4d_EmxPCWDLBHTbKjQamQc-zcPmGbC0VnvpTGpOUhA748eJXugtbt3uRKrsAg3LDZfTcywx3Ke0TAuuVmlxqJ4TApm2rMezJmBlzq88ulkQzkr4Ul8DVBSBrR6C"/>
+</div>
+<div class="p-md bg-surface flex justify-between items-center">
+<h3 class="font-headline-sm text-headline-sm">Cuddly Amigurumi</h3>
+<span class="text-primary font-label-md">From $35.00</span>
+</div>
+</div>
+<!-- Wearables Card -->
+<div class="md:col-span-2 group cursor-pointer bg-surface-container-low rounded-xl overflow-hidden warm-depth transition-transform duration-500 hover:scale-[1.01] flex flex-col">
+<div class="relative flex-grow grain-overlay overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A stylish, hand-hooked crochet cardigan in a muted sage green, featuring delicate buttons and a complex open-stitch pattern. The garment is styled on a wooden hanger against a clean cream-colored plaster wall. The lighting is high-key and soft, highlighting the high-quality cotton yarn and the meticulous detail of each stitch. The mood is chic, modern, and high-end boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6RMOEGYVLGXLROWtZb0EPWhtyfBG3vUW_v341UGthhsO_L-MySamx9CihXadAyfejzImJoSY6gtjdpoGccFfBCOdn3jvzm6LPy6gakD-6oVvAUTxrrubu7fcG3UUmfShqXmeUccG0VuJeyOaM69Pg_WCQFZEt1qCd7RjPEIw-Mljvmm8_xyWlhaI_JCc_SA7e5w1-QmoRsp_5VCHe7-56Zv4Bg65dxHgSnBWZy0IbcFLOm7MVVqFpiTeFey97qSZvAqFlOb6BfIsg"/>
+</div>
+<div class="p-md bg-surface flex justify-between items-center">
+<h3 class="font-headline-sm text-headline-sm">Artisan Wearables</h3>
+<span class="text-primary font-label-md">Explore Knitwear</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Maker Section -->
+<section class="w-full bg-surface-container-low py-xl overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid md:grid-cols-12 gap-lg items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden warm-depth grain-overlay">
+<img class="w-full h-full object-cover" data-alt="A candid, warm portrait of a maker in her late thirties, smiling gently while working on a crochet project. She is seated in a cozy corner filled with baskets of colorful yarn and antique wooden shelves. The scene is bathed in natural morning light, creating a welcoming and personal atmosphere. The image feels authentic, celebrating the heritage and slow-paced craftsmanship of the Rainbow Corchet brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsFqldXA1J4f8jTxRknXKEwR5m_yg2BDswVg_tOYOg-yF3RrnnVP1sLloZS9ZB3c5Us__pUlQsoKbFcj1vvuMplMD8m9ik-dMfHKboCznwvTJa0t5gieCIydOPfpFbd9uPI5K0c5W-mruXIVhVK3pHYwG-Ks4QWGTc8leEs7VxtVE-FW-FLtxD2rI_078gLW9O31jR2RNaznAlPaNm9nCzzLElPyxW68Q-F8LDTvJfGE3TwdPwfrue_aquRjE_FZoBb6g6PBnyF9-p"/>
+</div>
+<!-- Stitch pattern decoration -->
+<div class="absolute -top-md -right-md w-32 h-32 opacity-10 pointer-events-none">
+<svg class="fill-primary" viewbox="0 0 100 100">
+<circle cx="10" cy="10" r="2"></circle><circle cx="30" cy="10" r="2"></circle><circle cx="50" cy="10" r="2"></circle>
+<circle cx="20" cy="30" r="2"></circle><circle cx="40" cy="30" r="2"></circle><circle cx="60" cy="30" r="2"></circle>
+<circle cx="10" cy="50" r="2"></circle><circle cx="30" cy="50" r="2"></circle><circle cx="50" cy="50" r="2"></circle>
+</svg>
+</div>
+</div>
+<div class="md:col-span-7 md:pl-lg">
+<h4 class="font-label-md text-label-md text-secondary mb-xs">The Maker's Story</h4>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-on-surface mb-md italic">Elena Vance</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+                        "For me, crochet isn't just a hobby; it's a connection to my grandmother's porch and the rhythmic clinking of hooks that defined my childhood. Every piece I create at Rainbow Corchet is designed to bring that same sense of heritage and enduring comfort into your home."
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">
+                        Working primarily with ethically sourced 100% natural fibers, Elena spends weeks on single commissions, ensuring that the tension and weight of every piece are perfect for a lifetime of use.
+                    </p>
+<div class="flex items-center gap-md">
+<img class="w-16 h-16 rounded-full object-cover grayscale opacity-50" data-alt="Close up of artisan hands holding a wooden crochet hook and beige yarn, demonstrating the meticulous craft process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm_iwCKcj-tPVZUZZVrOUy8Sqppoj2b-mBjTQgBUEDvIY6uHBJoyqBura3UCfv-0jCZFOtUIVhp2bfovPiAbSh7OSyc7qbqcROaX50PYDTy1d87GZAWppAMZRWw_wXeq6ttKkSJbV0tlY3X1hx6llVeEY6CTjnfBgogES3z9XsrbwyZTEy8LxMKBdJuXSeX_7orOY-ntoIEha1RScEzepTOKYDNQyJ2z98MHqAckPOE7NTlkT0Q-fwN0wU7HjNHY2OK8OyAeQSLj--"/>
+<div>
+<p class="font-label-md text-label-md text-primary uppercase tracking-widest">Since 2012</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Handcrafted in Portland, Oregon</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Values -->
+<section class="w-full max-w-container-max mx-auto px-gutter py-xl">
+<div class="grid md:grid-cols-3 gap-lg border-t border-outline-variant/30 pt-xl">
+<div class="flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="eco">eco</span>
+<h4 class="font-headline-sm text-headline-sm">Ethically Sourced</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We only use natural fibers from suppliers who treat their workers and animals with respect.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="history_edu">history_edu</span>
+<h4 class="font-headline-sm text-headline-sm">Heritage Design</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Patterns inspired by decades of family tradition, modernized for contemporary living.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="local_shipping">local_shipping</span>
+<h4 class="font-headline-sm text-headline-sm">Plastic-Free Shipping</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Your order arrives in 100% recyclable, beautiful packaging that protects the earth.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-start gap-lg bg-surface-container-high dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="max-w-xs">
+<span class="font-headline-md text-headline-md italic text-on-surface dark:text-on-background mb-md block">Rainbow Corchet</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Hand-hooked with patience and heritage. Bringing artisanal warmth to your modern lifestyle.</p>
+<p class="text-on-tertiary-fixed-variant font-label-sm text-label-sm">© 2024 Rainbow Corchet. Hand-hooked with patience and heritage.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-xl w-full md:w-auto">
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-label-md text-primary uppercase">Explore</h5>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Shop All</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Gift Cards</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Wholesale</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-label-md text-primary uppercase">Support</h5>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Care Guide</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-200" href="#">Privacy</a>
+</div>
+<div class="flex flex-col gap-sm col-span-2 md:col-span-1">
+<h5 class="font-label-md text-label-md text-primary uppercase">Connect</h5>
+<div class="flex gap-md mb-xs">
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors" data-icon="share">share</button>
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors" data-icon="mail">mail</button>
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors" data-icon="camera">camera</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Join our newsletter for 10% off your first handcrafted item.</p>
+<div class="flex">
+<input class="bg-surface border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary w-full py-xs px-0 text-sm" placeholder="Email address" type="email"/>
+<button class="material-symbols-outlined text-secondary ml-xs" data-icon="chevron_right">chevron_right</button>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
