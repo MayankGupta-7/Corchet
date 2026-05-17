@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
+const stripeKey = process.env.STRIPE_SECRET_KEY || 'sk_test_dummy_key';
+const stripe = require('stripe')(stripeKey);
 const auth = require('../middleware/auth');
 
 // @route   POST api/payment/create-intent
